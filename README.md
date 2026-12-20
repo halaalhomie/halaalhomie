@@ -6,12 +6,11 @@
 
 ### 🧠 About Me
 
-- 🎓 3rd-year B.Tech student passionate about Machine Learning & Deep Learning
+- 🎓 B.Tech student passionate about Machine Learning & Deep Learning
 - 📚 Completed the **Machine Learning Specialization**
 - 🧠 Working through the **Deep Learning Specialization**
 - 🤖 Exploring real-world ML projects — building practical apps, not just theory
 - 🔭 Currently learning about Sequential Networks and planning large-scale ML projects
-- 💼 Seeking paid internships for real-world experience and financial independence
 
 ---
 
